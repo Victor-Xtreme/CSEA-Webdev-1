@@ -2,6 +2,9 @@
 
 CleanFrame is a browser-based image metadata inspection and sanitization tool. Image bytes are processed in the browser; the application does not upload them. The interface uses system fonts and does not request remote font assets.
 
+###
+Live demo: https://csea-webdev-1-production.up.railway.app/
+
 ## Run locally
 
 Requirements: Node.js 20.19+ or 22.12+ (Vite 8).
